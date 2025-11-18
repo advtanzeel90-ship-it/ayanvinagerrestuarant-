@@ -1,0 +1,294 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delicious Bites - Menu</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+<script src="js/bootstrap.bundle.min.js"></script>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f8f9fa;
+    }
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      
+    }
+    .menu-section {
+      padding: 60px 0;
+    }
+     
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background-color: #d4af37;
+    }
+    .menu-item {
+      margin-bottom: 25px;
+      transition: transform 0.3s;
+    }
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .item-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 12px;
+    }
+    .item-price {
+      color: #d4af37;
+      font-weight: 600;
+    }
+    .item-desc {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 8px;
+    }
+    .badge-popular {
+      background-color: #e63946;
+      font-size: 0.7rem;
+    }
+    footer {
+      background-color: #2c2c2c;
+      color: #ccc;
+      padding: 40px 0;
+      margin-top: 60px;
+    }
+     
+      .navbar {
+            background-color: rgba(72, 72, 72, 0.53);
+            transition: background-color 0.3s ease;
+            border-radius: 50px;
+            /* background-image: url(imagVR.jpg); */
+        }
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #f1c40f !important;
+        }
+        .nav-link {
+            color: #fff !important;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #f1c40f !important;
+        }
+  </style>
+  </style>
+</head>
+<body>
+
+   <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <img src="imeages/logo 5.png"  alt="Best Chef Award" width="70px"height="70px" style="padding: 0%;">
+            <a class="navbar-brand" href="#">Vinegar Restaurant </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resturentmenu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gralley.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Awards.html">Awards</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+  <!-- Hero Section -->
+  <div class="bg-dark text-center text-white py-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Our Menu</h1>
+      <p class="lead">Fresh ingredients. Bold flavors. Made with love.</p>
+    </div>
+  </div>
+
+  <!-- Appetizers -->
+  <section id="appetizers" class="menu-section bg-white">
+    <div class="container">
+      <h2 class="section-title text-center">Appetizers</h2>
+      <div class="row">
+        <div class="col-md-4 menu-item">
+          <img src="imeages/briyani.jpg" alt="Bruschetta">
+          <div class="p-3">
+            <div class="d-flex justify-content-between align-items-start">
+              <h5 class="item-title">Biryani</h5>
+              <span class="badge badge-popular text-white">Popular</span>
+            </div>
+            <p class="item-desc">Toasted bread topped with fresh tomatoes, garlic, basil, and olive oil.</p>
+            <p class="item-price">$8.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/pasta 3.jpg" alt="Calamari">
+          <div class="p-3">
+            <h5 class="item-title">Pasta</h5>
+            <p class="item-desc">Lightly fried squid rings served with spicy marinara sauce.</p>
+            <p class="item-price">$12.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/taco.jpg" alt="Caprese">
+          <div class="p-3">
+            <h5 class="item-title">  mexican sandwatich </h5>
+            <p class="item-desc">Fresh mozzarella, tomatoes, basil, balsamic glaze.</p>
+            <p class="item-price">$10.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Courses -->
+  <section id="mains" class="menu-section bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Main Courses</h2>
+      <div class="row">
+        <div class="col-md-4 menu-item">
+          <img src="imeages/karahi.jpg" alt=" Chicken karahi">
+          <div class="p-3">
+            <h5 class="item-title">Chicken karahi</h5>
+            <p class="item-desc">San Marzano tomatoes, fresh mozzarella, basil, olive oil.</p>
+            <p class="item-price">$16.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/Mutton-Karahi.webp" alt="">
+          <div class="p-3">
+            <h5 class="item-title"> Mutton-Karahi</h5>
+            <p class="item-desc">Fettuccine in creamy truffle sauce with wild mushrooms.</p>
+            <p class="item-price">$19.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/mali karahi.jpg" alt="Steak">
+          <div class="p-3">
+            <h5 class="item-title">Beef White karahi   </h5>
+            <p class="item-desc">12oz ribeye, garlic butter, roasted vegetables, mashed potatoes.</p>
+            <p class="item-price">$32.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desserts -->
+  <section id="desserts" class="menu-section bg-white">
+    <div class="container">
+      <h2 class="section-title text-center">Desserts</h2>
+      <div class="row">
+        <div class="col-md-4 menu-item">
+          <img src="imeages/icecre.jpg" alt="Tiramisu">
+          <div class="p-3">
+            <h5 class="item-title">Ice Cream</h5>
+            <p class="item-desc">Espresso-soaked ladyfingers, mascarpone, cocoa powder.</p>
+            <p class="item-price">$7.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/cake.webp" alt="Cheesecake">
+          <div class="p-3">
+            <h5 class="item-title">  Cheesecake</h5>
+            <p class="item-desc">Creamy cheesecake with berry compote.</p>
+            <p class="item-price">$8.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/lava cake.avif" alt="Lava Cake">
+          <div class="p-3">
+            <h5 class="item-title">Chocolate Lava Cake</h5>
+            <p class="item-desc">Warm chocolate cake with molten center, vanilla ice cream.</p>
+            <p class="item-price">$9.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beverages -->
+  <section id="beverages" class="menu-section bg-light">
+    <div class="container">
+      <h2 class="section-title text-center"> BBQ</h2>
+      <div class="row">
+        <div class="col-md-4 menu-item">
+          <img src="imeages/mali boti.jpg" alt="Wine">
+          <div class="p-3">
+            <h5 class="item-title">Mali Boti </h5>
+            <p class="item-desc"> </p>
+            <p class="item-price">$8.00  </p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/tikka.jpg" alt=" ">
+          <div class="p-3">
+            <h5 class="item-title">Cheast Tikka </h5>
+            <p class="item-desc">Fresh mint, lime, rum, soda, cane sugar.</p>
+            <p class="item-price">$10.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+        <div class="col-md-4 menu-item">
+          <img src="imeages/gola.jpg" alt="Coffee">
+          <div class="p-3">
+            <h5 class="item-title"> Gola kabab</h5>
+            <p class="item-desc"> </p>
+            <p class="item-price">$3.99</p>
+             <button type="button" class="btn btn-primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">&copy; 2021 Vinegar Restaurant. All rights reserved.</p>
+      <p class="small mb-0">123 Flavor Street, Foodie City | Open Daily 11AM - 10PM</p>
+    </div>
+  </footer>
+
+  
+</body>
+</html>

@@ -1,0 +1,263 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Awards & Recognition | La Belle Époque Restaurant</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <script src="js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --primary: #c9a96e;
+      --dark: #2c1a0d;
+      --light: #f8f9fa;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    h1, h2, h3, h5 {
+      font-family: 'Playfair Display', serif;
+      color: var(--dark);
+    }
+
+    .section-title {
+      position: relative;
+      display: inline-block;
+      padding-bottom: 15px;
+      margin-bottom: 40px;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background-color: var(--primary);
+    }
+
+    .award-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 300px;
+      width: 300px;
+      background-size: cover;
+      
+    }
+
+    .award-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .award-img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .award-year {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: var(--primary);
+      color: white;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 5px 12px;
+      border-radius: 50px;
+      z-index: 2;
+    }
+
+    .badge-gold {
+      background-color: #d4af37;
+      color: #fff;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-top: 8px;
+    }
+
+    .hero-section {
+      background-image: url( imeages/back\ ground\ esturant.jpg);
+      background-size: cover;
+      color: rgb(0, 0, 0);
+      padding: 120px 0;
+      text-align: center;
+    
+    }
+
+  
+    
+    footer {
+      background-color: #2c2c2c;
+      color: #ccc;
+      padding: 40px 0;
+      margin-top: 60px;
+    }
+      .navbar {
+            background-color: rgba(72, 72, 72, 0.53);
+            transition: background-color 0.3s ease;
+            border-radius: 50px;
+            /* background-image: url(imagVR.jpg); */
+        }
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #f1c40f !important;
+        }
+        .nav-link {
+            color: #fff !important;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #f1c40f !important;
+        }
+  </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <img src="imeages/logo 5.png"  alt="Best Chef Award" width="70px"height="70px" style="padding: 0%;">
+            <a class="navbar-brand" href="#">Vinegar Restaurant </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resturentmenu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gralley.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Awards.html">Awards</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Awards & Recognition</h1>
+      <p class="lead"> <b>Vinegar Restaurant</b></p>
+    </div>
+  </section>
+
+  <!-- Awards Timeline -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center section-title"> Awards </h2>
+
+      <div class="row g-4">
+        <!-- Award 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">
+            
+            <img src="imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>Michelin Star</h5>
+              <p class="text-muted mb-2">One Michelin Star</p>
+              <p class="small">"Exceptional cuisine, worth a special journey."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Award 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">
+            <img src="imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>World's 50 Best Restaurants</h5>
+              <p class="text-muted mb-2">#38 Globally</p>
+              <p class="small">Recognized among the elite dining destinations worldwide.</p>              
+            </div>
+          </div>
+        </div>
+
+        <!-- Award 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">
+            
+            <img src="imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>AAA Five Diamond Award</h5>
+              <p class="text-muted mb-2">Luxury Dining Experience</p>
+              <p class="small">Highest honor for hospitality excellence in North America.</p>            
+            </div>
+          </div>
+        </div>
+
+        <!-- Award 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">
+            <img src="imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>James Beard Award</h5>
+              <p class="text-muted mb-2">Outstanding Chef</p>
+              <p class="small">Chef Marie Laurent honored for culinary innovation.</p>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Award 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">
+            <img src="imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>Wine Spectator Grand Award</h5>
+              <p class="text-muted mb-2">Best of Award of Excellence</p>
+              <p class="small">One of the world's most outstanding wine programs.</p>
+             
+            </div>
+          </div>
+        </div>
+
+        <!-- Award 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="award-card position-relative">            
+            <img src=" imeages/awards6.jpg">
+            <div class="p-4">
+              <h5>Travelers’ Choice Award</h5>
+              <p class="text-muted mb-2">Top 10% Worldwide</p>
+              <p class="small">Consistently great reviews from diners globally.</p>
+              S
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">&copy; 2021 Vinegar Restaurant. All rights reserved.</p>
+      <p class="small mb-0">123 Flavor Street, Foodie City | Open Daily 11AM - 10PM</p>
+    </div>
+  </footer>
+   
+</body>
+</html>
